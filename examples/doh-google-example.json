@@ -1,0 +1,1 @@
+{"AD":false,"Answer":[{"TTL":300,"data":"v=spf1 -all","name":"example.com.","type":16},{"TTL":300,"data":"_k2n1y4vw3qtb4skdx9e7dxt97qrmmq9","name":"example.com.","type":16}],"CD":false,"Comment":"Response from 2001:500:8f::53.","Question":[{"name":"example.com.","type":16}],"RA":true,"RD":true,"Status":0,"TC":false}

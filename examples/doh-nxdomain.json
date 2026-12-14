@@ -1,0 +1,1 @@
+{"AD":true,"Authority":[{"TTL":3600,"data":"a.iana-servers.net. noc.dns.icann.org. 2026121401 7200 3600 1209600 3600","name":"example.","type":6}],"CD":false,"Question":[{"name":"no-such-domain-0001.example.","type":16}],"RA":true,"RD":true,"Status":3,"TC":false}
